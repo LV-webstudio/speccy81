@@ -5,11 +5,11 @@ license: "CC-BY-4.0 AND MIT (see LICENSE)"
 compatibility: Claude Code.
 ---
 
-# Metoda Speccy81 · v1.9
+# Metoda Speccy81 · v1.8
 
 Przewodnik i szablony edycji podstawowej znajdują się w tym skillu:
 - `${CLAUDE_SKILL_DIR}/PRZEWODNIK.md` (ścieżka w pięciu krokach, fazy 0, 7 i 8, 13 złotych zasad i 10 krótkich zasad zespołu)
-- `${CLAUDE_SKILL_DIR}/szablony/` 01, 06, 09, 10, 13, 15, 20, 21 i 26 (pięć kroków w jednym dokumencie)
+- `${CLAUDE_SKILL_DIR}/szablony/` 01, 06, 09, 10, 13, 15, 20 i 21
 
 Na początku przeczytaj przewodnik.
 
@@ -24,7 +24,6 @@ rozpoczęty, to, co istnieje, zapisuje się w karcie kontekstu, a ścieżka jest
 3. Faza 7 · Krótki projekt (`09`) z decyzjami i rekomendacjami → **czekaj na zatwierdzenie**.
 4. Faza 8 · Budowa z testami na prawdziwych danych i testami terenowymi (`13`).
 5. Pamięć idempotentna (`15`) na zamknięcie każdego kroku.
-Jeśli wolisz jeden dokument na pięć kroków: `26`.
 
 ## 3. Zasady, których się nie pomija
 - Po kawałku: nie koduj ani nie projektuj architektury, dopóki nie ma kompletu badań i zatwierdzenia.
@@ -46,7 +45,6 @@ Jeśli wolisz jeden dokument na pięć kroków: `26`.
 - **Incydent** (ujawniony klucz lub dane): szablon `20`; ujawniony klucz: najpierw zastępczy, nigdy nie reaktywuj.
 - **Krótkie zasady zespołu** (przewodnik): minimum danych także na wyjściu (tylko identyfikatory, liczniki lub skróty); jeden punkt decyzji na daną wrażliwą; w razie wątpliwości – jak było.
 - **Bramka „kompiluje się”** (typy i build produkcyjny) przed uznaniem testów terenowych za dobre; test, który zawodzi, nie jest pomijany (`13`).
-- **Prototyp walidacyjny** przed zatwierdzeniem projektu opartego na technologii obarczonej ryzykiem: pytanie z odpowiedzią tak lub nie, mierzalne kryteria ustalone wcześniej, plan B i decyzja. **`AGENTE.md`** z misją agenta, który będzie zarządzał projektem, jego narzędziami, poziomami zatwierdzania (czytać / zmieniać / wydawać) i tym, jak raportuje.
 
 ---
-To jest **edycja podstawowa** Metody Speccy81. **Edycja pełna** dodaje równoległe fale badań, jeden audyt, wdrożenie i QA na innym urządzeniu, publikację, koordynację kilku komputerów, walidatory i 27 szablonów. Licencja Shania Webstudio™: https://shaniawebstudio.com/
+To jest **edycja podstawowa** Metody Speccy81. **Edycja pełna** dodaje równoległe fale badań, jeden audyt, wdrożenie i QA na innym urządzeniu, publikację, koordynację kilku komputerów, walidatory i 25 szablonów. Licencja Shania Webstudio: https://shaniawebstudio.com/

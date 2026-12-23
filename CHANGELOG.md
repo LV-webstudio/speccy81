@@ -1,17 +1,5 @@
 # Changelog / Registro de cambios
 
-## 1.9.0 — 2026-10-12
-
-**EN.** Light mode, validation prototype, and working with the cloud and other tools. Brand: Shania Webstudio™ (shaniawebstudio.com).
-- **Basic edition:** phase 7 adds a **validation prototype** before committing the design to a risky technology (one yes/no question, measurable criteria fixed in advance, a time limit and a plan B) and a short **`AGENTE.md`** (mission of the agent that will run the project, its tools, what it may read, change or spend without asking, and how it reports). New **template 26 · Light mode**: the five steps in one document, for 1–2 day projects. 9 templates.
-- **Phase 7 · Design:** validation prototype before committing the design to a technology with a known risk; a result that looks good but misses the thresholds is a NO. Every project carries an `AGENTE.md` written during design: mission, tools, approval levels (read · change · spend) and how it reports, with «Proof:».
-- Nine languages: EN, ES, CA, PT, FR, IT, DE, NL and PL.
-
-**ES.** Modo ligero, prototipo de validación y trabajo con la nube y con otras herramientas. Marca: Shania Webstudio™ (shaniawebstudio.com).
-- **Edición básica:** la fase 7 añade un **prototipo de validación** antes de comprometer el diseño con una tecnología de riesgo (una pregunta de sí o no, criterios medibles fijados antes, límite de tiempo y plan B) y un **`AGENTE.md`** corto (misión del agente que gestionará el proyecto, sus herramientas, qué puede leer, cambiar o gastar sin preguntar y cómo informa). **Plantilla nueva 26 · Modo ligero**: los cinco pasos en un solo documento, para proyectos de 1–2 días. 9 plantillas.
-- **Fase 7 · Diseño:** prototipo de validación antes de comprometer el diseño con una tecnología de riesgo conocido; un resultado que parece bueno pero no cumple los umbrales es un NO. Cada proyecto lleva un `AGENTE.md` redactado en el diseño: misión, herramientas, niveles de aprobación (leer · cambiar · gastar) y cómo informa, con «Prueba:».
-- Nueve idiomas: EN, ES, CA, PT, FR, IT, DE, NL y PL.
-
 ## 1.8.0 — 2026-10-03
 
 **EN.** Quality gates and deployment with a safety net.

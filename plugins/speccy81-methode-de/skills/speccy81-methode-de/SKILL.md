@@ -5,11 +5,11 @@ license: "CC-BY-4.0 AND MIT (see LICENSE)"
 compatibility: Claude Code.
 ---
 
-# Speccy81-Methode · v1.9
+# Speccy81-Methode · v1.8
 
 Leitfaden und Vorlagen der Basis-Edition, innerhalb dieser Skill:
 - `${CLAUDE_SKILL_DIR}/LEITFADEN.md` (Ablauf in fünf Schritten, Phasen 0, 7 und 8, 13 goldene Regeln und 10 Kurzregeln des Teams)
-- `${CLAUDE_SKILL_DIR}/vorlagen/` 01, 06, 09, 10, 13, 15, 20, 21 und 26 (die fünf Schritte in einem einzigen Dokument)
+- `${CLAUDE_SKILL_DIR}/vorlagen/` 01, 06, 09, 10, 13, 15, 20 und 21
 
 Zu Beginn den Leitfaden lesen.
 
@@ -24,7 +24,6 @@ begonnen ist, wird das Vorhandene im Kontextblatt erfasst, und es geht genauso w
 3. Phase 7 · Kurzes Design (`09`) mit Entscheidungen und Empfehlungen → **Freigabe abwarten**.
 4. Phase 8 · Aufbau mit echten Tests und Feldtests (`13`).
 5. Idempotentes Gedächtnis (`15`) beim Abschluss jedes Schritts.
-Wer lieber ein einziges Dokument für die fünf Schritte möchte: `26`.
 
 ## 3. Regeln, die nicht übersprungen werden
 - In Etappen: weder programmieren noch Architektur entwerfen, bevor Recherche und Freigabe vorliegen.
@@ -46,7 +45,6 @@ Wer lieber ein einziges Dokument für die fünf Schritte möchte: `26`.
 - **Vorfall** (offengelegter Schlüssel oder offengelegte Daten): Vorlage `20`; offengelegter Schlüssel: zuerst der Ersatz, nie reaktivieren.
 - **Kurzregeln des Teams** (Leitfaden): minimale Daten auch bei der Ausgabe (nur IDs, Zählungen oder Hashes); ein einziger Entscheidungspunkt pro sensibler Angabe; im Zweifel wie zuvor.
 - **Tor «kompiliert»** (Typen und Produktions-Build), bevor die Feldtests als bestanden gelten; ein fehlschlagender Test wird nicht übersprungen (`13`).
-- **Validierungsprototyp**, bevor das Design auf eine riskante Technologie festgelegt wird: Ja-oder-Nein-Frage, vorher festgelegte messbare Kriterien, Plan B und Entscheidung. **`AGENTE.md`** mit der Mission des Agenten, der das Projekt verwalten wird, seinen Werkzeugen, den Freigabestufen (lesen / ändern / ausgeben) und wie er berichtet.
 
 ---
-Dies ist die **Basis-Edition** der Speccy81-Methode. Die **vollständige Edition** ergänzt die parallelen Recherchewellen, das einzige Audit, das Deployment und die QA auf einem anderen Gerät, die Veröffentlichung, die Koordination mehrerer Rechner, die Validatoren und 27 Vorlagen. Lizenziert von Shania Webstudio™: https://shaniawebstudio.com/
+Dies ist die **Basis-Edition** der Speccy81-Methode. Die **vollständige Edition** ergänzt die parallelen Recherchewellen, das einzige Audit, das Deployment und die QA auf einem anderen Gerät, die Veröffentlichung, die Koordination mehrerer Rechner, die Validatoren und 25 Vorlagen. Lizenziert von Shania Webstudio: https://shaniawebstudio.com/

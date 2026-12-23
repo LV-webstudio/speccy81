@@ -7,7 +7,7 @@ EN. Which licence covers which files:
   - Scripts and code — every .sh, .js, .mjs and .json file: MIT License. See LICENSE.
   - Images (assets/, plugins/*/.claude-plugin/icon.png): CC BY 4.0, like the text.
   - Each plugin folder also carries its own LICENSE with both licences, so it can be used on its own.
-Suggested attribution: «Método Speccy81 · Shania Webstudio™ · shaniawebstudio.com»
+Suggested attribution: «Método Speccy81 · Shania Webstudio · shaniawebstudio.com»
 The COMPLETE edition is NOT covered by these licences: it remains proprietary to Shania Webstudio.
 
 ES. Qué licencia cubre cada fichero:
@@ -16,5 +16,5 @@ ES. Qué licencia cubre cada fichero:
   - Scripts y código — todos los .sh, .js, .mjs y .json: licencia MIT. Ver LICENSE.
   - Imágenes (assets/, plugins/*/.claude-plugin/icon.png): CC BY 4.0, como el texto.
   - Cada carpeta de plugin lleva además su propio LICENSE con las dos licencias, para usarla suelta.
-Atribución sugerida: «Método Speccy81 · Shania Webstudio™ · shaniawebstudio.com»
+Atribución sugerida: «Método Speccy81 · Shania Webstudio · shaniawebstudio.com»
 La edición COMPLETA NO está cubierta por estas licencias: sigue siendo propiedad de Shania Webstudio.

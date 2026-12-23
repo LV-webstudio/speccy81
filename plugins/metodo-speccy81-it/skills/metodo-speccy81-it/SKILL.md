@@ -5,11 +5,11 @@ license: "CC-BY-4.0 AND MIT (see LICENSE)"
 compatibility: Claude Code.
 ---
 
-# Metodo Speccy81 · v1.9
+# Metodo Speccy81 · v1.8
 
 Guida e modelli dell'edizione base, all'interno di questa skill:
 - `${CLAUDE_SKILL_DIR}/GUIDA.md` (percorso in cinque passi, fasi 0, 7 e 8, 13 regole d'oro e 10 regole brevi del team)
-- `${CLAUDE_SKILL_DIR}/modelli/` 01, 06, 09, 10, 13, 15, 20, 21 e 26 (i cinque passi in un solo documento)
+- `${CLAUDE_SKILL_DIR}/modelli/` 01, 06, 09, 10, 13, 15, 20 e 21
 
 Leggi la guida all'inizio.
 
@@ -24,7 +24,6 @@ avviato, ciò che esiste si raccoglie nella scheda di contesto e si procede allo
 3. Fase 7 · Progettazione breve (`09`) con decisioni e raccomandazioni → **attendere l'approvazione**.
 4. Fase 8 · Costruzione con prove reali e sul campo (`13`).
 5. Memoria idempotente (`15`) alla chiusura di ogni passo.
-Se si preferisce un solo documento per i cinque passi: `26`.
 
 ## 3. Regole che non si saltano
 - Per parti: non programmare né progettare l'architettura finché la ricerca e l'approvazione non sono complete.
@@ -46,7 +45,6 @@ Se si preferisce un solo documento per i cinque passi: `26`.
 - **Incidente** (chiave o dati esposti): modello `20`; chiave esposta: prima la sostitutiva, mai riattivare.
 - **Regole brevi del team** (guida): dato minimo anche in uscita (solo id, conteggi o impronte); un solo punto di decisione per dato sensibile; nel dubbio, com'era.
 - **Porta «compila»** (tipi e build di produzione) prima di dare per buone le prove sul campo; una prova che fallisce non si salta (`13`).
-- **Prototipo di validazione** prima di impegnare la progettazione con una tecnologia di rischio: domanda da sì o no, criteri misurabili fissati prima, piano B e decisione. **`AGENTE.md`** con la missione dell'agente che gestirà il progetto, i suoi strumenti, i livelli di approvazione (leggere / modificare / spendere) e come riferisce.
 
 ---
-Questa è l'**edizione base** del Metodo Speccy81. L'**edizione completa** aggiunge le ondate di ricerca in parallelo, l'audit unico, la distribuzione e la QA su un altro dispositivo, la pubblicazione, il coordinamento di più macchine, i validatori e 27 modelli. Con licenza di Shania Webstudio™: https://shaniawebstudio.com/
+Questa è l'**edizione base** del Metodo Speccy81. L'**edizione completa** aggiunge le ondate di ricerca in parallelo, l'audit unico, la distribuzione e la QA su un altro dispositivo, la pubblicazione, il coordinamento di più macchine, i validatori e 25 modelli. Con licenza di Shania Webstudio: https://shaniawebstudio.com/

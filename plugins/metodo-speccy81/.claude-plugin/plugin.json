@@ -1,8 +1,8 @@
 {
   "name": "metodo-speccy81",
   "displayName": "Método Speccy81",
-  "version": "1.9.0",
-  "description": "Método Speccy81 (Shania Webstudio) para plantear un proyecto de la idea al lanzamiento: investigación por partes, conocimiento verificado, auditoría, diseño aprobado antes de programar, pruebas de campo y publicación. Modo desde cero y modo proyecto ya empezado, con plantillas y validador.",
+  "version": "1.8.0",
+  "description": "Método Speccy81 (Shania Webstudio) para plantear un proyecto de la idea al lanzamiento: investigación por partes, conocimiento verificado, auditoría, diseño aprobado antes de programar, pruebas de campo y publicación. Modo desde cero y modo proyecto ya empezado, con plantillas.",
   "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Shania Webstudio (Speccy81)"

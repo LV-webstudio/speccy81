@@ -1,4 +1,4 @@
-# Speccy81 Method — from idea to launch with Claude Code
+# Speccy81 Method
 
 ![Speccy81 Method](assets/banner.jpg)
 
@@ -62,16 +62,8 @@ Then ask Claude Code to "apply the Speccy81 method", also for a project that is 
 
 ## How to get the complete edition
 
-The complete edition is licensed by Shania Webstudio. Request access by writing to hola@shaniawebstudio.com or through [shaniawebstudio.com](https://shaniawebstudio.com/).
+The complete edition is licensed by Shania Webstudio. Request access through [shaniawebstudio.com](https://shaniawebstudio.com/).
 
 ## License
 
 The basic edition is offered under two licences: **CC BY 4.0** for the guide, SKILL.md and templates (free use, including commercial use, with attribution) and **MIT** for scripts and code. Suggested attribution: «Método Speccy81 · Shania Webstudio · shaniawebstudio.com». The complete edition is not covered by these licences. See [LICENSE](LICENSE).
-
-## Contact
-
-- Email: hola@shaniawebstudio.com
-- Website: https://shaniawebstudio.com
-
----
-*Speccy81 is a method by Shania Webstudio.*
